@@ -1,11 +1,14 @@
-/* 原创学习题；专业复核状态见每题。 */
+/* 原创基础练习，全部待逐题专业复核。 */
 window.QUESTION_BANK = {
-  "version": "2026-12-18.1",
+  "version": "2026-12-18.2",
   "subjects": [
     "药学专业知识（一）",
     "药学专业知识（二）",
     "药学综合知识与技能",
-    "药事管理与法规"
+    "药事管理与法规",
+    "中药学专业知识（一）",
+    "中药学专业知识（二）",
+    "中药学综合知识与技能"
   ],
   "questions": [
     {
@@ -4087,6 +4090,4346 @@ window.QUESTION_BANK = {
       "explanation": "本题应选“不能以行政处罚代替刑事责任”。行政与刑事责任适用依据不同。涉嫌犯罪应依法移送，不能以罚款作为不追究犯罪的替代条件。 本题的其他选项不回答题干所限定的对象或环节，解题时应先识别关键词，再区分同类概念。",
       "review": "待逐题专业复核",
       "source": "law"
+    },
+    {
+      "id": "s5-001",
+      "subject": 4,
+      "category": "中药性能",
+      "stem": "中药四气通常指哪四种药性？",
+      "options": [
+        "酸苦甘辛",
+        "升降浮沉",
+        "君臣佐使",
+        "望闻问切",
+        "寒热温凉"
+      ],
+      "answer": 4,
+      "explanation": "本题应选“寒热温凉”。四气概括药物寒热性质，平性另作描述。寒凉和温热是作用性质的归纳，不能仅凭入口温度判断，也不等于现代药理学中的某一个单一效应。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s5-002",
+      "subject": 4,
+      "category": "中药性能",
+      "stem": "四气理论主要用于辨别药物哪方面的作用倾向？",
+      "options": [
+        "寒热属性",
+        "药材重量",
+        "炮制批号",
+        "包装等级",
+        "植物株高"
+      ],
+      "answer": 0,
+      "explanation": "本题应选“寒热属性”。四气概括药物寒热性质，平性另作描述。寒凉和温热是作用性质的归纳，不能仅凭入口温度判断，也不等于现代药理学中的某一个单一效应。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s5-003",
+      "subject": 4,
+      "category": "中药性能",
+      "stem": "五味中的辛味在传统理论中通常具有何种作用？",
+      "options": [
+        "收敛固涩",
+        "发散行气行血",
+        "软坚泻下",
+        "补益缓急",
+        "仅利水渗湿"
+      ],
+      "answer": 1,
+      "explanation": "本题应选“发散行气行血”。五味既包含实际滋味，也概括作用特点。辛能散能行，酸能收能涩；具体药物的作用还须结合四气、归经和其他性能分析。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s5-004",
+      "subject": 4,
+      "category": "中药性能",
+      "stem": "五味中的酸味在传统理论中通常具有何种作用？",
+      "options": [
+        "发散解表",
+        "软坚泻下",
+        "收敛固涩",
+        "芳香开窍",
+        "辛散行气"
+      ],
+      "answer": 2,
+      "explanation": "本题应选“收敛固涩”。五味既包含实际滋味，也概括作用特点。辛能散能行，酸能收能涩；具体药物的作用还须结合四气、归经和其他性能分析。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s5-005",
+      "subject": 4,
+      "category": "中药性能",
+      "stem": "五味中的甘味常概括哪组作用？",
+      "options": [
+        "燥湿降泄",
+        "收敛固涩",
+        "软坚泻下",
+        "补益和中缓急",
+        "发散行气"
+      ],
+      "answer": 3,
+      "explanation": "本题应选“补益和中缓急”。甘、苦的理论作用不能凭味觉孤立推断。甘味可补、和、缓；苦味可泄、燥、坚，具体含义需放在相应病机和药物中理解。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s5-006",
+      "subject": 4,
+      "category": "中药性能",
+      "stem": "五味中的苦味常概括哪组作用？",
+      "options": [
+        "能补能缓",
+        "能收能涩",
+        "能散能行",
+        "仅调和口感",
+        "能泄能燥能坚"
+      ],
+      "answer": 4,
+      "explanation": "本题应选“能泄能燥能坚”。甘、苦的理论作用不能凭味觉孤立推断。甘味可补、和、缓；苦味可泄、燥、坚，具体含义需放在相应病机和药物中理解。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s5-007",
+      "subject": 4,
+      "category": "中药性能",
+      "stem": "咸味药物传统作用特点之一是什么？",
+      "options": [
+        "软坚散结",
+        "发散解表",
+        "补气升阳",
+        "收敛固涩",
+        "芳香醒脾"
+      ],
+      "answer": 0,
+      "explanation": "本题应选“软坚散结”。咸味常与软坚、泻下等联系，淡味常与渗湿利水联系。性能分类用于学习比较，不能替代具体药物适应证和安全性评估。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s5-008",
+      "subject": 4,
+      "category": "中药性能",
+      "stem": "淡味药物传统作用特点之一是什么？",
+      "options": [
+        "强烈发汗",
+        "渗湿利水",
+        "温经散寒",
+        "软坚散结",
+        "涌吐痰涎"
+      ],
+      "answer": 1,
+      "explanation": "本题应选“渗湿利水”。咸味常与软坚、泻下等联系，淡味常与渗湿利水联系。性能分类用于学习比较，不能替代具体药物适应证和安全性评估。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s5-009",
+      "subject": 4,
+      "category": "中药性能",
+      "stem": "归经主要表示药物作用对什么具有选择性？",
+      "options": [
+        "包装形态",
+        "采收年份",
+        "脏腑经络部位",
+        "制药企业",
+        "药材售价"
+      ],
+      "answer": 2,
+      "explanation": "本题应选“脏腑经络部位”。归经描述作用部位的选择性，升降浮沉描述作用趋向。二者不是一回事，也不能只凭药材在水中沉浮判定药物的升降浮沉。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s5-010",
+      "subject": 4,
+      "category": "中药性能",
+      "stem": "升降浮沉主要概括药物的哪种性质？",
+      "options": [
+        "药材密度",
+        "药材浮力实测值",
+        "包装尺寸",
+        "作用趋向",
+        "处方书写顺序"
+      ],
+      "answer": 3,
+      "explanation": "本题应选“作用趋向”。归经描述作用部位的选择性，升降浮沉描述作用趋向。二者不是一回事，也不能只凭药材在水中沉浮判定药物的升降浮沉。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s5-011",
+      "subject": 4,
+      "category": "中药配伍",
+      "stem": "两种功效相近的药物配合以增强原有功效，称为？",
+      "options": [
+        "相恶",
+        "相反",
+        "相畏",
+        "单行",
+        "相须"
+      ],
+      "answer": 4,
+      "explanation": "本题应选“相须”。相须强调功效相近相互增强，相使强调主辅协同。二者都属于增效关系，但配伍角色与功效关系不同，应按具体组合分析。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s5-012",
+      "subject": 4,
+      "category": "中药配伍",
+      "stem": "一种药为主、另一种药辅助以提高疗效，称为？",
+      "options": [
+        "相使",
+        "相杀",
+        "相反",
+        "相恶",
+        "单行"
+      ],
+      "answer": 0,
+      "explanation": "本题应选“相使”。相须强调功效相近相互增强，相使强调主辅协同。二者都属于增效关系，但配伍角色与功效关系不同，应按具体组合分析。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s5-013",
+      "subject": 4,
+      "category": "中药配伍",
+      "stem": "一种药的毒副作用被另一种药减轻或消除，对前者称为？",
+      "options": [
+        "相反",
+        "相畏",
+        "相恶",
+        "相须",
+        "单行"
+      ],
+      "answer": 1,
+      "explanation": "本题应选“相畏”。相畏和相杀从相反方向描述同一类减毒关系。学习时应明确题干的主语，不能只看到减毒就忽略谁影响谁。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s5-014",
+      "subject": 4,
+      "category": "中药配伍",
+      "stem": "一种药能够减轻或消除另一种药的毒副作用，对前者称为？",
+      "options": [
+        "相使",
+        "相恶",
+        "相杀",
+        "相反",
+        "单行"
+      ],
+      "answer": 2,
+      "explanation": "本题应选“相杀”。相畏和相杀从相反方向描述同一类减毒关系。学习时应明确题干的主语，不能只看到减毒就忽略谁影响谁。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s5-015",
+      "subject": 4,
+      "category": "中药配伍",
+      "stem": "两药合用后，一药使另一药原有功效降低，称为？",
+      "options": [
+        "相须",
+        "相使",
+        "相杀",
+        "相恶",
+        "相畏"
+      ],
+      "answer": 3,
+      "explanation": "本题应选“相恶”。相恶侧重减效，相反侧重不良反应或毒性风险增加。配伍术语有专门定义，不能用日常语言中的喜恶来推断。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s5-016",
+      "subject": 4,
+      "category": "中药配伍",
+      "stem": "两药合用可能产生或增强毒副作用，称为？",
+      "options": [
+        "相须",
+        "相使",
+        "单行",
+        "相杀",
+        "相反"
+      ],
+      "answer": 4,
+      "explanation": "本题应选“相反”。相恶侧重减效，相反侧重不良反应或毒性风险增加。配伍术语有专门定义，不能用日常语言中的喜恶来推断。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s5-017",
+      "subject": 4,
+      "category": "炮制基础",
+      "stem": "去除杂质及非药用部位的炮制前处理称为？",
+      "options": [
+        "净制",
+        "酒炙",
+        "醋炙",
+        "煅制",
+        "蜜炙"
+      ],
+      "answer": 0,
+      "explanation": "本题应选“净制”。净制保证药用部位和洁净度，切制使饮片形态适于调剂和进一步处理。两者都不能简单等同于已经完成全部炮制质量控制。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s5-018",
+      "subject": 4,
+      "category": "炮制基础",
+      "stem": "把净药材加工成适宜片型，主要属于什么工序？",
+      "options": [
+        "发酵",
+        "切制",
+        "发芽",
+        "煅制",
+        "提纯"
+      ],
+      "answer": 1,
+      "explanation": "本题应选“切制”。净制保证药用部位和洁净度，切制使饮片形态适于调剂和进一步处理。两者都不能简单等同于已经完成全部炮制质量控制。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s5-019",
+      "subject": 4,
+      "category": "炮制基础",
+      "stem": "为使药材便于切片而控制水分使其软化，属于何种处理？",
+      "options": [
+        "高温煅烧",
+        "干馏",
+        "软化处理",
+        "灭菌包装",
+        "浓缩提取"
+      ],
+      "answer": 2,
+      "explanation": "本题应选“软化处理”。软化需结合质地、成分和片型要求，过度浸润可能造成成分损失。不同药材不应套用完全相同的处理参数。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s5-020",
+      "subject": 4,
+      "category": "炮制基础",
+      "stem": "判断药材软化程度时，较合理的原则是什么？",
+      "options": [
+        "浸泡越久越好",
+        "所有药材统一浸泡天数",
+        "必须完全溶解",
+        "达到切制需要并避免过度浸润",
+        "只看外包装颜色"
+      ],
+      "answer": 3,
+      "explanation": "本题应选“达到切制需要并避免过度浸润”。软化需结合质地、成分和片型要求，过度浸润可能造成成分损失。不同药材不应套用完全相同的处理参数。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s5-021",
+      "subject": 4,
+      "category": "炮制基础",
+      "stem": "用液体辅料与药材共同炒制的炮制方法通常称为？",
+      "options": [
+        "单纯净制",
+        "机械粉碎",
+        "干燥过筛",
+        "冷冻包装",
+        "炙法"
+      ],
+      "answer": 4,
+      "explanation": "本题应选“炙法”。炙法利用液体辅料参与炮制，清炒不加辅料。辅料会影响工艺和作用特点，不能把所有加热处理都称为同一种方法。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s5-022",
+      "subject": 4,
+      "category": "炮制基础",
+      "stem": "炒制时不加入固体或液体辅料，通常称为？",
+      "options": [
+        "清炒法",
+        "麸炒法",
+        "砂炒法",
+        "酒炙法",
+        "蜜炙法"
+      ],
+      "answer": 0,
+      "explanation": "本题应选“清炒法”。炙法利用液体辅料参与炮制，清炒不加辅料。辅料会影响工艺和作用特点，不能把所有加热处理都称为同一种方法。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s5-023",
+      "subject": 4,
+      "category": "炮制基础",
+      "stem": "以酒为辅料处理药材的常见炮制方法是？",
+      "options": [
+        "盐炙",
+        "酒炙",
+        "姜炙",
+        "醋炙",
+        "蜜炙"
+      ],
+      "answer": 1,
+      "explanation": "本题应选“酒炙”。酒炙与醋炙是不同辅料参与的炮制方法。具体药物的辅料用量、工艺和作用变化须依适用标准，不应仅凭辅料名自行操作。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s5-024",
+      "subject": 4,
+      "category": "炮制基础",
+      "stem": "以醋为辅料处理药材的常见炮制方法是？",
+      "options": [
+        "酒炙",
+        "盐炙",
+        "醋炙",
+        "姜炙",
+        "蜜炙"
+      ],
+      "answer": 2,
+      "explanation": "本题应选“醋炙”。酒炙与醋炙是不同辅料参与的炮制方法。具体药物的辅料用量、工艺和作用变化须依适用标准，不应仅凭辅料名自行操作。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s5-025",
+      "subject": 4,
+      "category": "炮制基础",
+      "stem": "以食盐水为辅料的炙法是？",
+      "options": [
+        "酒炙",
+        "醋炙",
+        "蜜炙",
+        "盐炙",
+        "油炙"
+      ],
+      "answer": 3,
+      "explanation": "本题应选“盐炙”。盐炙和蜜炙应符合具体品种炮制标准。炮制品名称、质量和使用目的需对应，不能任意以生品代替炮制品。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s5-026",
+      "subject": 4,
+      "category": "炮制基础",
+      "stem": "以炼蜜为辅料的炙法是？",
+      "options": [
+        "盐炙",
+        "姜炙",
+        "酒炙",
+        "醋炙",
+        "蜜炙"
+      ],
+      "answer": 4,
+      "explanation": "本题应选“蜜炙”。盐炙和蜜炙应符合具体品种炮制标准。炮制品名称、质量和使用目的需对应，不能任意以生品代替炮制品。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s5-027",
+      "subject": 4,
+      "category": "炮制基础",
+      "stem": "矿物、贝壳类药材常用的高温处理方法之一是？",
+      "options": [
+        "煅法",
+        "发芽法",
+        "发酵法",
+        "润法",
+        "筛选法"
+      ],
+      "answer": 0,
+      "explanation": "本题应选“煅法”。煅法利用高温改变质地或成分状态，煅淬还包括淬入液体步骤。工艺要求因品种而异，不是把所有矿物任意烧热即可使用。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s5-028",
+      "subject": 4,
+      "category": "炮制基础",
+      "stem": "煅至规定程度后投入液体辅料中骤冷的方法称为？",
+      "options": [
+        "清炒",
+        "煅淬",
+        "蜜炙",
+        "发酵",
+        "净制"
+      ],
+      "answer": 1,
+      "explanation": "本题应选“煅淬”。煅法利用高温改变质地或成分状态，煅淬还包括淬入液体步骤。工艺要求因品种而异，不是把所有矿物任意烧热即可使用。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s5-029",
+      "subject": 4,
+      "category": "炮制基础",
+      "stem": "借助微生物或酶作用使药材发生转化的炮制方法是？",
+      "options": [
+        "煅淬",
+        "清炒",
+        "发酵",
+        "切制",
+        "筛选"
+      ],
+      "answer": 2,
+      "explanation": "本题应选“发酵”。发酵和发芽具有不同的生物过程。均需控制条件和质量，不能把自然霉变视为合格发酵，也不能将腐败药材继续使用。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s5-030",
+      "subject": 4,
+      "category": "炮制基础",
+      "stem": "使种子在适宜条件下萌发的炮制方法称为？",
+      "options": [
+        "发酵",
+        "酒炙",
+        "煅法",
+        "发芽",
+        "干馏"
+      ],
+      "answer": 3,
+      "explanation": "本题应选“发芽”。发酵和发芽具有不同的生物过程。均需控制条件和质量，不能把自然霉变视为合格发酵，也不能将腐败药材继续使用。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s5-031",
+      "subject": 4,
+      "category": "中药化学",
+      "stem": "多数生物碱结构中含有哪种元素？",
+      "options": [
+        "氦",
+        "氖",
+        "氩",
+        "氙",
+        "氮"
+      ],
+      "answer": 4,
+      "explanation": "本题应选“氮”。生物碱是一类含氮天然化合物，许多呈碱性。游离碱与盐的溶解性常不同，但不能将一般规律绝对化，需考虑具体结构。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s5-032",
+      "subject": 4,
+      "category": "中药化学",
+      "stem": "生物碱与酸作用形成盐后，水溶性通常怎样变化？",
+      "options": [
+        "通常增加但有例外",
+        "必定全部消失",
+        "总是不变",
+        "全部成为气体",
+        "所有品种均绝对不溶"
+      ],
+      "answer": 0,
+      "explanation": "本题应选“通常增加但有例外”。生物碱是一类含氮天然化合物，许多呈碱性。游离碱与盐的溶解性常不同，但不能将一般规律绝对化，需考虑具体结构。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s5-033",
+      "subject": 4,
+      "category": "中药化学",
+      "stem": "苷类通常由糖与什么部分连接组成？",
+      "options": [
+        "游离金属单质",
+        "苷元",
+        "玻璃纤维",
+        "所有无机盐",
+        "惰性气体"
+      ],
+      "answer": 1,
+      "explanation": "本题应选“苷元”。苷类由糖基与非糖部分结合，非糖部分称苷元。苷键类型影响水解等性质，不能认为所有苷的稳定性和提取方法相同。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s5-034",
+      "subject": 4,
+      "category": "中药化学",
+      "stem": "连接糖与苷元的化学键称为？",
+      "options": [
+        "肽键这一唯一类型",
+        "金属键",
+        "苷键",
+        "核苷酸磷酸骨架",
+        "晶格连接"
+      ],
+      "answer": 2,
+      "explanation": "本题应选“苷键”。苷类由糖基与非糖部分结合，非糖部分称苷元。苷键类型影响水解等性质，不能认为所有苷的稳定性和提取方法相同。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s5-035",
+      "subject": 4,
+      "category": "中药化学",
+      "stem": "皂苷水溶液振摇后较典型的现象是什么？",
+      "options": [
+        "立即生成金属",
+        "必定完全无泡沫",
+        "必定变成油层",
+        "形成较持久的泡沫",
+        "形成可燃气体"
+      ],
+      "answer": 3,
+      "explanation": "本题应选“形成较持久的泡沫”。皂苷具有表面活性，泡沫可作为初步观察。泡沫并非单一皂苷专属反应，不能凭此完成品种、纯度和含量判定。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s5-036",
+      "subject": 4,
+      "category": "中药化学",
+      "stem": "仅凭泡沫现象能否确认样品一定含某一种皂苷？",
+      "options": [
+        "能确认全部结构",
+        "能确定准确含量",
+        "能排除所有杂质",
+        "能代替全部质量检查",
+        "不能，需要进一步鉴别"
+      ],
+      "answer": 4,
+      "explanation": "本题应选“不能，需要进一步鉴别”。皂苷具有表面活性，泡沫可作为初步观察。泡沫并非单一皂苷专属反应，不能凭此完成品种、纯度和含量判定。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s5-037",
+      "subject": 4,
+      "category": "中药化学",
+      "stem": "黄酮类化合物常见的基本碳骨架是？",
+      "options": [
+        "C6-C3-C6",
+        "C1-C1-C1",
+        "单一NaCl晶格",
+        "纯硅氧骨架",
+        "只由氮原子构成"
+      ],
+      "answer": 0,
+      "explanation": "本题应选“C6-C3-C6”。糖基常提高分子的亲水性和极性，但取代基与溶剂也影响实际溶解行为。黄酮类的分类不能仅依溶液颜色确定。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s5-038",
+      "subject": 4,
+      "category": "中药化学",
+      "stem": "黄酮苷较相应游离苷元通常具有怎样的极性趋势？",
+      "options": [
+        "极性必定变为零",
+        "极性通常增大",
+        "必定转为惰性气体",
+        "只改变元素种类",
+        "所有结构完全相同"
+      ],
+      "answer": 1,
+      "explanation": "本题应选“极性通常增大”。糖基常提高分子的亲水性和极性，但取代基与溶剂也影响实际溶解行为。黄酮类的分类不能仅依溶液颜色确定。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s5-039",
+      "subject": 4,
+      "category": "中药化学",
+      "stem": "蒽醌类属于哪类天然化合物？",
+      "options": [
+        "单纯无机盐",
+        "蛋白质类",
+        "醌类",
+        "脂肪酸甘油酯类",
+        "淀粉类"
+      ],
+      "answer": 2,
+      "explanation": "本题应选“醌类”。醌类含有特定共轭羰基结构，蒽醌为其中一类。结构类型与性质相关，但不能据此断言所有醌类都有相同药理作用。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s5-040",
+      "subject": 4,
+      "category": "中药化学",
+      "stem": "醌类结构的重要特征之一是什么？",
+      "options": [
+        "只含饱和烃链",
+        "全部仅含氮氢",
+        "必然不含氧",
+        "具有醌式羰基体系",
+        "全部为金属元素"
+      ],
+      "answer": 3,
+      "explanation": "本题应选“具有醌式羰基体系”。醌类含有特定共轭羰基结构，蒽醌为其中一类。结构类型与性质相关，但不能据此断言所有醌类都有相同药理作用。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s5-041",
+      "subject": 4,
+      "category": "中药化学",
+      "stem": "挥发油的重要物理特点之一是什么？",
+      "options": [
+        "全部为无机晶体",
+        "全部不挥发",
+        "全部仅含蛋白质",
+        "全部可无限混溶于水",
+        "具有挥发性"
+      ],
+      "answer": 4,
+      "explanation": "本题应选“具有挥发性”。挥发油通常含多种挥发性成分，水蒸气蒸馏需考虑成分稳定性和原料特性。不能将所有芳香药材或所有成分一律长时间蒸煮。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s5-042",
+      "subject": 4,
+      "category": "中药化学",
+      "stem": "分离某些适宜挥发油常采用什么方法？",
+      "options": [
+        "水蒸气蒸馏",
+        "单纯高温灼烧",
+        "强酸完全消解",
+        "金属熔炼",
+        "干法压片"
+      ],
+      "answer": 0,
+      "explanation": "本题应选“水蒸气蒸馏”。挥发油通常含多种挥发性成分，水蒸气蒸馏需考虑成分稳定性和原料特性。不能将所有芳香药材或所有成分一律长时间蒸煮。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s5-043",
+      "subject": 4,
+      "category": "中药化学",
+      "stem": "鞣质与蛋白质相互作用可出现什么现象？",
+      "options": [
+        "形成金属钠",
+        "形成沉淀或复合物",
+        "必定转为气体",
+        "全部生成淀粉",
+        "所有蛋白完全无变化"
+      ],
+      "answer": 1,
+      "explanation": "本题应选“形成沉淀或复合物”。鞣质含有较多酚羟基，可与蛋白质等相互作用。该性质在分析和配伍研究中有意义，不能只凭沉淀就确定其具体结构。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s5-044",
+      "subject": 4,
+      "category": "中药化学",
+      "stem": "鞣质常归入哪类化学成分？",
+      "options": [
+        "惰性气体类",
+        "单纯脂肪烃类",
+        "多酚类",
+        "无机碱类",
+        "硅酸盐类"
+      ],
+      "answer": 2,
+      "explanation": "本题应选“多酚类”。鞣质含有较多酚羟基，可与蛋白质等相互作用。该性质在分析和配伍研究中有意义，不能只凭沉淀就确定其具体结构。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s5-045",
+      "subject": 4,
+      "category": "中药鉴定",
+      "stem": "通过形状、颜色、断面、气味等识别药材属于？",
+      "options": [
+        "仅含量测定",
+        "仅微生物检查",
+        "仅包装计数",
+        "性状鉴定",
+        "仅价格比较"
+      ],
+      "answer": 3,
+      "explanation": "本题应选“性状鉴定”。性状与显微是不同层面的鉴别方法。完整鉴定还可能结合来源、理化等证据，不能因单个外观特征相似就认定真伪。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s5-046",
+      "subject": 4,
+      "category": "中药鉴定",
+      "stem": "借助显微镜观察组织构造和粉末特征属于？",
+      "options": [
+        "只看标签",
+        "临床疗效评价",
+        "市场价格鉴定",
+        "药物剂量计算",
+        "显微鉴定"
+      ],
+      "answer": 4,
+      "explanation": "本题应选“显微鉴定”。性状与显微是不同层面的鉴别方法。完整鉴定还可能结合来源、理化等证据，不能因单个外观特征相似就认定真伪。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s5-047",
+      "subject": 4,
+      "category": "中药鉴定",
+      "stem": "核对药材的原植物或原动物种属及药用部位属于？",
+      "options": [
+        "基原鉴定",
+        "仅重量差异检查",
+        "仅包装验收",
+        "仅浸出物测定",
+        "仅水分测定"
+      ],
+      "answer": 0,
+      "explanation": "本题应选“基原鉴定”。基原鉴定重在法定来源，理化鉴定重在化学和物理证据。商品名可能有混淆，法定来源与药用部位应结合标准核查。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s5-048",
+      "subject": 4,
+      "category": "中药鉴定",
+      "stem": "使用化学反应或色谱分析辅助识别药材属于？",
+      "options": [
+        "仅产地口述",
+        "理化鉴定",
+        "仅凭售价",
+        "仅凭包装图案",
+        "只记录库存"
+      ],
+      "answer": 1,
+      "explanation": "本题应选“理化鉴定”。基原鉴定重在法定来源，理化鉴定重在化学和物理证据。商品名可能有混淆，法定来源与药用部位应结合标准核查。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s5-049",
+      "subject": 4,
+      "category": "中药鉴定",
+      "stem": "薄层色谱常用缩写是什么？",
+      "options": [
+        "GMP",
+        "GSP",
+        "TLC",
+        "ADR",
+        "INR"
+      ],
+      "answer": 2,
+      "explanation": "本题应选“TLC”。薄层色谱比较需在规定条件下与对照进行。比移值受固定相、展开剂等影响，不应跨不同条件直接认定同一成分。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s5-050",
+      "subject": 4,
+      "category": "中药鉴定",
+      "stem": "在同一展开条件下，薄层色谱斑点迁移位置常用什么值描述？",
+      "options": [
+        "国际标准化比值INR",
+        "肾小球滤过率",
+        "治疗指数",
+        "比移值Rf",
+        "血细胞比容"
+      ],
+      "answer": 3,
+      "explanation": "本题应选“比移值Rf”。薄层色谱比较需在规定条件下与对照进行。比移值受固定相、展开剂等影响，不应跨不同条件直接认定同一成分。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s5-051",
+      "subject": 4,
+      "category": "中药质量",
+      "stem": "药材水分超过规定限度可能增加什么风险？",
+      "options": [
+        "必然提高全部疗效",
+        "自动变为无菌品",
+        "永久稳定",
+        "消除所有虫卵",
+        "霉变和成分变化"
+      ],
+      "answer": 4,
+      "explanation": "本题应选“霉变和成分变化”。水分与灰分属于质量评价项目，含义不同。灰分包括药材本身及外来无机物贡献，应按具体标准判定，不能只看数值大小随意下结论。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s5-052",
+      "subject": 4,
+      "category": "中药质量",
+      "stem": "灰分测定主要帮助评价什么？",
+      "options": [
+        "无机残留相关质量情况",
+        "患者血压",
+        "药物体内半衰期",
+        "包装设计",
+        "学习进度"
+      ],
+      "answer": 0,
+      "explanation": "本题应选“无机残留相关质量情况”。水分与灰分属于质量评价项目，含义不同。灰分包括药材本身及外来无机物贡献，应按具体标准判定，不能只看数值大小随意下结论。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s5-053",
+      "subject": 4,
+      "category": "中药质量",
+      "stem": "酸不溶性灰分偏高可提示哪类杂质问题？",
+      "options": [
+        "可溶性糖必然升高",
+        "泥沙等硅酸盐类杂质",
+        "全部挥发油丢失",
+        "全部蛋白质增加",
+        "药物归经改变"
+      ],
+      "answer": 1,
+      "explanation": "本题应选“泥沙等硅酸盐类杂质”。酸不溶性灰分与泥沙等外来无机物有关；浸出物是条件性总量指标，不能替代特定成分含量测定或疗效评价。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s5-054",
+      "subject": 4,
+      "category": "中药质量",
+      "stem": "浸出物测定反映什么方面的信息？",
+      "options": [
+        "单一有效成分的精确含量",
+        "全部临床疗效",
+        "规定溶剂和条件下可提取成分总量",
+        "全部毒性大小",
+        "唯一基原证据"
+      ],
+      "answer": 2,
+      "explanation": "本题应选“规定溶剂和条件下可提取成分总量”。酸不溶性灰分与泥沙等外来无机物有关；浸出物是条件性总量指标，不能替代特定成分含量测定或疗效评价。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s5-055",
+      "subject": 4,
+      "category": "中药制剂",
+      "stem": "饮片加水煎煮、去渣取汁形成的传统剂型是？",
+      "options": [
+        "丸剂",
+        "散剂",
+        "栓剂",
+        "汤剂",
+        "胶囊剂"
+      ],
+      "answer": 3,
+      "explanation": "本题应选“汤剂”。汤剂与散剂的制备方式不同，成分提取和用法也不同。剂型改变可能影响释放与使用，不能将二者剂量简单按重量等同换算。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s5-056",
+      "subject": 4,
+      "category": "中药制剂",
+      "stem": "药材粉碎混匀制成粉末状制剂通常称为？",
+      "options": [
+        "汤剂",
+        "注射剂",
+        "滴眼剂",
+        "贴膏剂",
+        "散剂"
+      ],
+      "answer": 4,
+      "explanation": "本题应选“散剂”。汤剂与散剂的制备方式不同，成分提取和用法也不同。剂型改变可能影响释放与使用，不能将二者剂量简单按重量等同换算。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s5-057",
+      "subject": 4,
+      "category": "中药制剂",
+      "stem": "以蜂蜜为黏合剂制成的丸剂称为？",
+      "options": [
+        "蜜丸",
+        "水丸",
+        "糊丸",
+        "蜡丸",
+        "滴丸"
+      ],
+      "answer": 0,
+      "explanation": "本题应选“蜜丸”。丸剂分类与赋形剂、制备方法相关。不同丸剂的溶散和服用要求不同，应以具体制剂标准和说明书为准。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s5-058",
+      "subject": 4,
+      "category": "中药制剂",
+      "stem": "以水或规定水性液体为赋形剂泛制的丸剂通常称为？",
+      "options": [
+        "蜜丸",
+        "水丸",
+        "蜡丸",
+        "糊丸",
+        "浓缩蜜丸"
+      ],
+      "answer": 1,
+      "explanation": "本题应选“水丸”。丸剂分类与赋形剂、制备方法相关。不同丸剂的溶散和服用要求不同，应以具体制剂标准和说明书为准。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s5-059",
+      "subject": 4,
+      "category": "中药制剂",
+      "stem": "将药物提取物等制成颗粒状制剂，称为？",
+      "options": [
+        "栓剂",
+        "软膏剂",
+        "颗粒剂",
+        "气雾剂",
+        "滴眼剂"
+      ],
+      "answer": 2,
+      "explanation": "本题应选“颗粒剂”。颗粒剂属于剂型名称，稳定性是质量研究内容。储存条件和有效期应基于研究与批准信息，不能凭外观正常无限延长使用。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s5-060",
+      "subject": 4,
+      "category": "中药制剂",
+      "stem": "制剂稳定性研究主要用于确定什么？",
+      "options": [
+        "所有患者的确切疗效",
+        "商品宣传语",
+        "处方医师资格",
+        "质量随时间及环境变化的情况",
+        "考试及格线"
+      ],
+      "answer": 3,
+      "explanation": "本题应选“质量随时间及环境变化的情况”。颗粒剂属于剂型名称，稳定性是质量研究内容。储存条件和有效期应基于研究与批准信息，不能凭外观正常无限延长使用。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s6-001",
+      "subject": 5,
+      "category": "解表药",
+      "stem": "麻黄在传统功效分类中属于哪类解表药？",
+      "options": [
+        "发散风热药",
+        "发散风寒药",
+        "清热泻火药",
+        "补阴药",
+        "收涩药"
+      ],
+      "answer": 1,
+      "explanation": "本题应选“发散风寒药”。麻黄与薄荷分属不同解表类别，前者偏发散风寒，后者偏发散风热。类别识记不能替代辨证，也不能据题目自行选药治疗。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s6-002",
+      "subject": 5,
+      "category": "解表药",
+      "stem": "薄荷在传统功效分类中属于哪类解表药？",
+      "options": [
+        "温里药",
+        "补血药",
+        "发散风热药",
+        "收涩药",
+        "驱虫药"
+      ],
+      "answer": 2,
+      "explanation": "本题应选“发散风热药”。麻黄与薄荷分属不同解表类别，前者偏发散风寒，后者偏发散风热。类别识记不能替代辨证，也不能据题目自行选药治疗。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s6-003",
+      "subject": 5,
+      "category": "解表药",
+      "stem": "桂枝传统功效中与经脉相关的一项是？",
+      "options": [
+        "清热燥湿",
+        "收敛固涩",
+        "凉血止血",
+        "温通经脉",
+        "杀虫止痒"
+      ],
+      "answer": 3,
+      "explanation": "本题应选“温通经脉”。桂枝与葛根均可涉及解表，但作用特点不同。前者有温通经脉之长，后者有生津等特点，学习时应保留各药独特功效。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s6-004",
+      "subject": 5,
+      "category": "解表药",
+      "stem": "葛根传统功效中与津液相关的一项是？",
+      "options": [
+        "收敛止汗",
+        "温肾助阳",
+        "峻下逐水",
+        "凉血止血",
+        "生津止渴"
+      ],
+      "answer": 4,
+      "explanation": "本题应选“生津止渴”。桂枝与葛根均可涉及解表，但作用特点不同。前者有温通经脉之长，后者有生津等特点，学习时应保留各药独特功效。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s6-005",
+      "subject": 5,
+      "category": "清热药",
+      "stem": "石膏按主要功效通常归入哪类药？",
+      "options": [
+        "清热泻火药",
+        "温里药",
+        "补气药",
+        "收涩药",
+        "驱虫药"
+      ],
+      "answer": 0,
+      "explanation": "本题应选“清热泻火药”。石膏与知母都可清热泻火，但知母兼滋阴润燥。药物比较应抓兼有功效和使用边界，不能把同类药视为完全等效。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s6-006",
+      "subject": 5,
+      "category": "清热药",
+      "stem": "知母除清热泻火外，传统功效还包括？",
+      "options": [
+        "峻下逐水",
+        "滋阴润燥",
+        "温中散寒",
+        "固精缩尿",
+        "开窍醒神"
+      ],
+      "answer": 1,
+      "explanation": "本题应选“滋阴润燥”。石膏与知母都可清热泻火，但知母兼滋阴润燥。药物比较应抓兼有功效和使用边界，不能把同类药视为完全等效。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s6-007",
+      "subject": 5,
+      "category": "清热药",
+      "stem": "黄连主要归入哪类清热药？",
+      "options": [
+        "清虚热药",
+        "温里药",
+        "清热燥湿药",
+        "补阳药",
+        "收涩药"
+      ],
+      "answer": 2,
+      "explanation": "本题应选“清热燥湿药”。黄连、黄芩都具有清热燥湿等特点，具体兼有功效有差别。功效分类用于复习，不表示所有出血或感染都适合使用。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s6-008",
+      "subject": 5,
+      "category": "清热药",
+      "stem": "黄芩传统功效中的止血作用通常概括为？",
+      "options": [
+        "温经止血为唯一作用",
+        "补血止血为唯一作用",
+        "单纯收敛止血",
+        "泻火解毒并止血",
+        "峻下逐水"
+      ],
+      "answer": 3,
+      "explanation": "本题应选“泻火解毒并止血”。黄连、黄芩都具有清热燥湿等特点，具体兼有功效有差别。功效分类用于复习，不表示所有出血或感染都适合使用。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s6-009",
+      "subject": 5,
+      "category": "清热药",
+      "stem": "金银花主要归入哪类清热药？",
+      "options": [
+        "清热燥湿药",
+        "清虚热药",
+        "补血药",
+        "温里药",
+        "清热解毒药"
+      ],
+      "answer": 4,
+      "explanation": "本题应选“清热解毒药”。金银花与连翘常在清热解毒类中比较，连翘兼消肿散结等功效。传统功效用语不能直接等同对所有病原的临床疗效。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s6-010",
+      "subject": 5,
+      "category": "清热药",
+      "stem": "连翘传统功效中与结块相关的一项是？",
+      "options": [
+        "消肿散结",
+        "温肾固精",
+        "补气升阳",
+        "温肺化饮",
+        "涩肠止泻"
+      ],
+      "answer": 0,
+      "explanation": "本题应选“消肿散结”。金银花与连翘常在清热解毒类中比较，连翘兼消肿散结等功效。传统功效用语不能直接等同对所有病原的临床疗效。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s6-011",
+      "subject": 5,
+      "category": "清热药",
+      "stem": "生地黄主要具有哪组传统功效？",
+      "options": [
+        "补火助阳散寒",
+        "清热凉血养阴生津",
+        "峻下逐水",
+        "温经止血",
+        "燥湿化痰"
+      ],
+      "answer": 1,
+      "explanation": "本题应选“清热凉血养阴生津”。生地黄偏清热凉血、养阴生津；玄参亦能清热凉血、滋阴，并有解毒散结特点。生地黄与熟地黄的功效不可混为一谈。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s6-012",
+      "subject": 5,
+      "category": "清热药",
+      "stem": "玄参传统功效中还包括哪一项？",
+      "options": [
+        "发汗解表",
+        "补火助阳",
+        "解毒散结",
+        "涩肠止泻",
+        "涌吐痰涎"
+      ],
+      "answer": 2,
+      "explanation": "本题应选“解毒散结”。生地黄偏清热凉血、养阴生津；玄参亦能清热凉血、滋阴，并有解毒散结特点。生地黄与熟地黄的功效不可混为一谈。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s6-013",
+      "subject": 5,
+      "category": "清热药",
+      "stem": "青蒿主要归入哪类清热药？",
+      "options": [
+        "温里药",
+        "补气药",
+        "收涩药",
+        "清虚热药",
+        "芳香化湿药"
+      ],
+      "answer": 3,
+      "explanation": "本题应选“清虚热药”。青蒿、地骨皮均涉及清虚热，地骨皮兼清肺降火。应将传统功效与具体临床证候区分，不可仅凭发热或咳嗽自行选择。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s6-014",
+      "subject": 5,
+      "category": "清热药",
+      "stem": "地骨皮的传统功效中与肺有关的一项是？",
+      "options": [
+        "温肺化饮",
+        "宣肺发汗",
+        "补肺益气",
+        "敛肺止咳为唯一作用",
+        "清肺降火"
+      ],
+      "answer": 4,
+      "explanation": "本题应选“清肺降火”。青蒿、地骨皮均涉及清虚热，地骨皮兼清肺降火。应将传统功效与具体临床证候区分，不可仅凭发热或咳嗽自行选择。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s6-015",
+      "subject": 5,
+      "category": "泻下药",
+      "stem": "大黄按主要功效通常归入哪类药？",
+      "options": [
+        "攻下药",
+        "润下药",
+        "补气药",
+        "开窍药",
+        "温里药"
+      ],
+      "answer": 0,
+      "explanation": "本题应选“攻下药”。大黄、芒硝属于攻下类常见比较对象，但功效侧重不同。攻下药不能作为长期自行通便的通用方案，使用须辨证并核对禁忌。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s6-016",
+      "subject": 5,
+      "category": "泻下药",
+      "stem": "芒硝传统功效中与燥屎相关的特点是？",
+      "options": [
+        "温肾助阳",
+        "润燥软坚",
+        "固精缩尿",
+        "祛风止痒",
+        "补气摄血"
+      ],
+      "answer": 1,
+      "explanation": "本题应选“润燥软坚”。大黄、芒硝属于攻下类常见比较对象，但功效侧重不同。攻下药不能作为长期自行通便的通用方案，使用须辨证并核对禁忌。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s6-017",
+      "subject": 5,
+      "category": "泻下药",
+      "stem": "火麻仁主要归入哪类泻下药？",
+      "options": [
+        "攻下药",
+        "峻下逐水药",
+        "润下药",
+        "温里药",
+        "收涩药"
+      ],
+      "answer": 2,
+      "explanation": "本题应选“润下药”。火麻仁、郁李仁均有润肠通便特点，郁李仁还涉及利水消肿。不能将润下类药物与所有腹痛、便秘情形直接对应。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s6-018",
+      "subject": 5,
+      "category": "泻下药",
+      "stem": "郁李仁除润肠通便外，传统功效还包括？",
+      "options": [
+        "补血调经",
+        "清心开窍",
+        "固表止汗",
+        "利水消肿",
+        "温经止血"
+      ],
+      "answer": 3,
+      "explanation": "本题应选“利水消肿”。火麻仁、郁李仁均有润肠通便特点，郁李仁还涉及利水消肿。不能将润下类药物与所有腹痛、便秘情形直接对应。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s6-019",
+      "subject": 5,
+      "category": "祛风湿药",
+      "stem": "独活主要归入哪类药？",
+      "options": [
+        "补气药",
+        "清热泻火药",
+        "收涩药",
+        "驱虫药",
+        "祛风湿药"
+      ],
+      "answer": 4,
+      "explanation": "本题应选“祛风湿药”。独活与桑寄生均可用于祛风湿的理论分类，桑寄生兼补肝肾、强筋骨。药物相近功效不意味着安全性和适用人群完全相同。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s6-020",
+      "subject": 5,
+      "category": "祛风湿药",
+      "stem": "桑寄生除祛风湿外，传统功效还包括？",
+      "options": [
+        "补肝肾强筋骨",
+        "峻下逐水",
+        "发汗解表",
+        "清热泻火",
+        "涌吐痰涎"
+      ],
+      "answer": 0,
+      "explanation": "本题应选“补肝肾强筋骨”。独活与桑寄生均可用于祛风湿的理论分类，桑寄生兼补肝肾、强筋骨。药物相近功效不意味着安全性和适用人群完全相同。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s6-021",
+      "subject": 5,
+      "category": "芳香化湿",
+      "stem": "广藿香主要归入哪类药？",
+      "options": [
+        "补血药",
+        "芳香化湿药",
+        "清虚热药",
+        "收涩药",
+        "平肝潜阳药"
+      ],
+      "answer": 1,
+      "explanation": "本题应选“芳香化湿药”。芳香化湿药重在化湿醒脾等作用。广藿香与砂仁兼有功效各异，具体炮制、煎服和适用证候应按品种及处方核对。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s6-022",
+      "subject": 5,
+      "category": "芳香化湿",
+      "stem": "砂仁传统功效中与脾胃相关的一组是？",
+      "options": [
+        "清热凉血",
+        "峻下逐水",
+        "化湿开胃温脾止泻",
+        "补火助阳",
+        "涌吐痰涎"
+      ],
+      "answer": 2,
+      "explanation": "本题应选“化湿开胃温脾止泻”。芳香化湿药重在化湿醒脾等作用。广藿香与砂仁兼有功效各异，具体炮制、煎服和适用证候应按品种及处方核对。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s6-023",
+      "subject": 5,
+      "category": "利水渗湿",
+      "stem": "茯苓除利水渗湿外，传统功效还包括？",
+      "options": [
+        "峻下逐水",
+        "发汗解表",
+        "温肾助阳",
+        "健脾宁心",
+        "清热凉血"
+      ],
+      "answer": 3,
+      "explanation": "本题应选“健脾宁心”。茯苓和薏苡仁均可归于利水渗湿类，并兼脾相关作用。不能把所有水肿都按同一原因处理，明显水肿应查明病因。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s6-024",
+      "subject": 5,
+      "category": "利水渗湿",
+      "stem": "薏苡仁传统功效中与脾相关的一项是？",
+      "options": [
+        "补火助阳",
+        "温经止血",
+        "固精缩尿",
+        "开窍醒神",
+        "健脾止泻"
+      ],
+      "answer": 4,
+      "explanation": "本题应选“健脾止泻”。茯苓和薏苡仁均可归于利水渗湿类，并兼脾相关作用。不能把所有水肿都按同一原因处理，明显水肿应查明病因。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s6-025",
+      "subject": 5,
+      "category": "利水渗湿",
+      "stem": "泽泻传统功效中除利水渗湿外，还包括？",
+      "options": [
+        "泄热",
+        "补血",
+        "温里",
+        "固表",
+        "开窍"
+      ],
+      "answer": 0,
+      "explanation": "本题应选“泄热”。泽泻兼泄热，车前子兼明目等，二者并非只有排尿相关作用。学习应区分利水、利尿通淋等不同传统分类和具体适用范围。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s6-026",
+      "subject": 5,
+      "category": "利水渗湿",
+      "stem": "车前子传统功效中与眼目相关的一项是？",
+      "options": [
+        "温经",
+        "明目",
+        "止汗",
+        "催吐",
+        "补火"
+      ],
+      "answer": 1,
+      "explanation": "本题应选“明目”。泽泻兼泄热，车前子兼明目等，二者并非只有排尿相关作用。学习应区分利水、利尿通淋等不同传统分类和具体适用范围。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s6-027",
+      "subject": 5,
+      "category": "温里药",
+      "stem": "附子主要归入哪类药？",
+      "options": [
+        "清热泻火药",
+        "清热解毒药",
+        "温里药",
+        "清虚热药",
+        "收涩药"
+      ],
+      "answer": 2,
+      "explanation": "本题应选“温里药”。附子与干姜均属温里类比较对象，但附子具有明确毒性风险，必须使用合格炮制品并严格遵循处方。此处只考分类与功效，不提供用量或自行处理方法。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s6-028",
+      "subject": 5,
+      "category": "温里药",
+      "stem": "干姜传统功效中与中焦相关的一项是？",
+      "options": [
+        "清热凉血",
+        "滋阴降火",
+        "清心开窍",
+        "温中散寒",
+        "软坚散结"
+      ],
+      "answer": 3,
+      "explanation": "本题应选“温中散寒”。附子与干姜均属温里类比较对象，但附子具有明确毒性风险，必须使用合格炮制品并严格遵循处方。此处只考分类与功效，不提供用量或自行处理方法。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s6-029",
+      "subject": 5,
+      "category": "温里药",
+      "stem": "肉桂传统功效中与经脉相关的一项是？",
+      "options": [
+        "清热燥湿",
+        "凉血止血",
+        "软坚散结",
+        "利湿退黄",
+        "温通经脉"
+      ],
+      "answer": 4,
+      "explanation": "本题应选“温通经脉”。肉桂、吴茱萸均涉及温散，但功效和使用限制不同。温里药不适用于所有怕冷或胃部不适，实际用药须辨证和专业指导。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s6-030",
+      "subject": 5,
+      "category": "温里药",
+      "stem": "吴茱萸传统功效中与呕吐相关的一项是？",
+      "options": [
+        "降逆止呕",
+        "清肺化痰",
+        "补血调经",
+        "敛汗固表",
+        "滋阴润燥"
+      ],
+      "answer": 0,
+      "explanation": "本题应选“降逆止呕”。肉桂、吴茱萸均涉及温散，但功效和使用限制不同。温里药不适用于所有怕冷或胃部不适，实际用药须辨证和专业指导。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s6-031",
+      "subject": 5,
+      "category": "理气药",
+      "stem": "陈皮主要归入哪类药？",
+      "options": [
+        "补血药",
+        "理气药",
+        "清虚热药",
+        "平肝潜阳药",
+        "驱虫药"
+      ],
+      "answer": 1,
+      "explanation": "本题应选“理气药”。陈皮以理气健脾、燥湿化痰等为特点；枳实有破气消积作用。理气与补气是不同方向，不能根据药名中气字混淆。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s6-032",
+      "subject": 5,
+      "category": "理气药",
+      "stem": "枳实传统功效中与积滞相关的一项是？",
+      "options": [
+        "固表止汗",
+        "补气升阳",
+        "破气消积",
+        "养血安神",
+        "清热凉血"
+      ],
+      "answer": 2,
+      "explanation": "本题应选“破气消积”。陈皮以理气健脾、燥湿化痰等为特点；枳实有破气消积作用。理气与补气是不同方向，不能根据药名中气字混淆。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s6-033",
+      "subject": 5,
+      "category": "消食药",
+      "stem": "山楂主要归入哪类药？",
+      "options": [
+        "收涩药",
+        "开窍药",
+        "补阳药",
+        "消食药",
+        "清虚热药"
+      ],
+      "answer": 3,
+      "explanation": "本题应选“消食药”。山楂与麦芽均属消食药，但各有所长及使用注意。食积只是辨证中的一类问题，持续腹痛或消化道出血应及时就医。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s6-034",
+      "subject": 5,
+      "category": "消食药",
+      "stem": "麦芽传统功效中与食积相关的一项是？",
+      "options": [
+        "峻下逐水",
+        "平肝潜阳",
+        "清心开窍",
+        "凉血止血",
+        "行气消食"
+      ],
+      "answer": 4,
+      "explanation": "本题应选“行气消食”。山楂与麦芽均属消食药，但各有所长及使用注意。食积只是辨证中的一类问题，持续腹痛或消化道出血应及时就医。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s6-035",
+      "subject": 5,
+      "category": "止血药",
+      "stem": "三七传统功效中最具代表性的组合是？",
+      "options": [
+        "散瘀止血消肿定痛",
+        "滋阴润燥",
+        "清心开窍",
+        "发汗解表",
+        "峻下逐水"
+      ],
+      "answer": 0,
+      "explanation": "本题应选“散瘀止血消肿定痛”。三七兼散瘀止血，白及偏收敛止血，作用特点不同。出血原因复杂，不能仅依据止血药分类处理呕血、便血等危险情况。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s6-036",
+      "subject": 5,
+      "category": "止血药",
+      "stem": "白及传统功效中的止血特点是？",
+      "options": [
+        "破气消积",
+        "收敛止血",
+        "温肺化饮",
+        "发汗解表",
+        "补火助阳"
+      ],
+      "answer": 1,
+      "explanation": "本题应选“收敛止血”。三七兼散瘀止血，白及偏收敛止血，作用特点不同。出血原因复杂，不能仅依据止血药分类处理呕血、便血等危险情况。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s6-037",
+      "subject": 5,
+      "category": "活血化瘀",
+      "stem": "丹参主要归入哪类药？",
+      "options": [
+        "补阳药",
+        "攻下药",
+        "活血化瘀药",
+        "驱虫药",
+        "芳香化湿药"
+      ],
+      "answer": 2,
+      "explanation": "本题应选“活血化瘀药”。丹参与川芎同涉及血行，但兼有功效不同。与抗凝或抗血小板药合用时应做相互作用评估，不能把天然来源等同无风险。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s6-038",
+      "subject": 5,
+      "category": "活血化瘀",
+      "stem": "川芎传统功效中与气血相关的组合是？",
+      "options": [
+        "补气摄血",
+        "收敛固涩",
+        "清热燥湿",
+        "活血行气",
+        "软坚润下"
+      ],
+      "answer": 3,
+      "explanation": "本题应选“活血行气”。丹参与川芎同涉及血行，但兼有功效不同。与抗凝或抗血小板药合用时应做相互作用评估，不能把天然来源等同无风险。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s6-039",
+      "subject": 5,
+      "category": "活血化瘀",
+      "stem": "桃仁除活血祛瘀外，传统功效还包括？",
+      "options": [
+        "固表止汗",
+        "补火助阳",
+        "清心开窍",
+        "发汗解表",
+        "润肠通便"
+      ],
+      "answer": 4,
+      "explanation": "本题应选“润肠通便”。桃仁与红花常作活血类比较，桃仁兼润肠。相关药物在妊娠等特殊情况下有使用限制，不能自行据功效名称选择。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s6-040",
+      "subject": 5,
+      "category": "活血化瘀",
+      "stem": "红花传统功效中与经脉相关的一项是？",
+      "options": [
+        "活血通经",
+        "收敛固经为唯一作用",
+        "温肾固精",
+        "敛肺止咳",
+        "涌吐痰涎"
+      ],
+      "answer": 0,
+      "explanation": "本题应选“活血通经”。桃仁与红花常作活血类比较，桃仁兼润肠。相关药物在妊娠等特殊情况下有使用限制，不能自行据功效名称选择。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s6-041",
+      "subject": 5,
+      "category": "化痰药",
+      "stem": "半夏传统功效中与痰湿相关的一项是？",
+      "options": [
+        "滋阴润肺",
+        "燥湿化痰",
+        "补气升阳",
+        "凉血止血",
+        "清虚热"
+      ],
+      "answer": 1,
+      "explanation": "本题应选“燥湿化痰”。半夏偏燥湿化痰，瓜蒌偏清热化痰，寒热倾向不同。半夏须关注炮制和毒性，不能把生品与炮制品随意互换。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s6-042",
+      "subject": 5,
+      "category": "化痰药",
+      "stem": "瓜蒌传统功效中与肺痰相关的一项是？",
+      "options": [
+        "温肺散寒",
+        "补肾固精",
+        "清热化痰",
+        "收敛止汗",
+        "峻下逐水"
+      ],
+      "answer": 2,
+      "explanation": "本题应选“清热化痰”。半夏偏燥湿化痰，瓜蒌偏清热化痰，寒热倾向不同。半夏须关注炮制和毒性，不能把生品与炮制品随意互换。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s6-043",
+      "subject": 5,
+      "category": "止咳平喘",
+      "stem": "苦杏仁传统功效中的肺部作用是？",
+      "options": [
+        "补气固表",
+        "清心开窍",
+        "升阳举陷",
+        "降气止咳平喘",
+        "凉血止血"
+      ],
+      "answer": 3,
+      "explanation": "本题应选“降气止咳平喘”。苦杏仁与百部均涉及咳嗽，但作用和安全边界不同。苦杏仁存在毒性风险，不得以试吃或超量服用方式验证药性。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s6-044",
+      "subject": 5,
+      "category": "止咳平喘",
+      "stem": "百部最具代表性的传统功效之一是？",
+      "options": [
+        "峻下逐水",
+        "补火助阳",
+        "软坚散结",
+        "凉血止血",
+        "润肺下气止咳"
+      ],
+      "answer": 4,
+      "explanation": "本题应选“润肺下气止咳”。苦杏仁与百部均涉及咳嗽，但作用和安全边界不同。苦杏仁存在毒性风险，不得以试吃或超量服用方式验证药性。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s6-045",
+      "subject": 5,
+      "category": "安神药",
+      "stem": "酸枣仁主要归入哪类安神药？",
+      "options": [
+        "养心安神药",
+        "重镇安神药",
+        "温里药",
+        "驱虫药",
+        "攻下药"
+      ],
+      "answer": 0,
+      "explanation": "本题应选“养心安神药”。酸枣仁、远志均涉及安神，但兼有功效不同。失眠可能涉及多种原因，传统安神分类不能替代精神心理或其他疾病评估。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s6-046",
+      "subject": 5,
+      "category": "安神药",
+      "stem": "远志传统功效中与神志相关的一项是？",
+      "options": [
+        "清热泻火",
+        "安神益智",
+        "峻下逐水",
+        "利湿退黄",
+        "补火助阳"
+      ],
+      "answer": 1,
+      "explanation": "本题应选“安神益智”。酸枣仁、远志均涉及安神，但兼有功效不同。失眠可能涉及多种原因，传统安神分类不能替代精神心理或其他疾病评估。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s6-047",
+      "subject": 5,
+      "category": "平肝息风",
+      "stem": "天麻最具代表性的传统功效之一是？",
+      "options": [
+        "补气升阳",
+        "收敛止汗",
+        "息风止痉",
+        "峻下逐水",
+        "清热燥湿"
+      ],
+      "answer": 2,
+      "explanation": "本题应选“息风止痉”。天麻与钩藤在平肝息风类中比较，但不能因抽搐就自行用药。新发抽搐、意识改变等需立即医疗评估。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s6-048",
+      "subject": 5,
+      "category": "平肝息风",
+      "stem": "钩藤传统功效中兼有的一项是？",
+      "options": [
+        "温中散寒",
+        "补肾助阳",
+        "敛肺止咳",
+        "清热平肝",
+        "润肠通便"
+      ],
+      "answer": 3,
+      "explanation": "本题应选“清热平肝”。天麻与钩藤在平肝息风类中比较，但不能因抽搐就自行用药。新发抽搐、意识改变等需立即医疗评估。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s6-049",
+      "subject": 5,
+      "category": "开窍药",
+      "stem": "麝香主要归入哪类药？",
+      "options": [
+        "补阴药",
+        "收涩药",
+        "润下药",
+        "消食药",
+        "开窍药"
+      ],
+      "answer": 4,
+      "explanation": "本题应选“开窍药”。开窍药的传统用途有严格辨证和安全要求。神志异常属于需要紧急评估的情形，不能用本题内容代替急救。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s6-050",
+      "subject": 5,
+      "category": "开窍药",
+      "stem": "石菖蒲传统功效中与神志相关的一项是？",
+      "options": [
+        "开窍醒神",
+        "固精缩尿",
+        "峻下逐水",
+        "凉血止血",
+        "补气升阳"
+      ],
+      "answer": 0,
+      "explanation": "本题应选“开窍醒神”。开窍药的传统用途有严格辨证和安全要求。神志异常属于需要紧急评估的情形，不能用本题内容代替急救。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s6-051",
+      "subject": 5,
+      "category": "补气药",
+      "stem": "人参主要归入哪类补虚药？",
+      "options": [
+        "补血药",
+        "补气药",
+        "补阴药",
+        "补阳药",
+        "收涩药"
+      ],
+      "answer": 1,
+      "explanation": "本题应选“补气药”。人参、黄芪均属补气药，但主次功效各有侧重。补气不等于所有疲劳都适用，症状持续应先明确原因。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s6-052",
+      "subject": 5,
+      "category": "补气药",
+      "stem": "黄芪传统功效中与肌表相关的一项是？",
+      "options": [
+        "发汗解表",
+        "清热凉血",
+        "固表止汗",
+        "峻下逐水",
+        "涌吐痰涎"
+      ],
+      "answer": 2,
+      "explanation": "本题应选“固表止汗”。人参、黄芪均属补气药，但主次功效各有侧重。补气不等于所有疲劳都适用，症状持续应先明确原因。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s6-053",
+      "subject": 5,
+      "category": "补气药",
+      "stem": "白术传统功效中与脾湿相关的组合是？",
+      "options": [
+        "清热凉血",
+        "软坚散结",
+        "涌吐痰涎",
+        "健脾益气燥湿利水",
+        "破血逐瘀"
+      ],
+      "answer": 3,
+      "explanation": "本题应选“健脾益气燥湿利水”。白术偏健脾燥湿，甘草可调和诸药，但并不意味着甘草与所有药都可无条件合用或长期大量服用，仍须核对安全信息。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s6-054",
+      "subject": 5,
+      "category": "补气药",
+      "stem": "甘草传统功效中与配伍协调相关的一项是？",
+      "options": [
+        "峻下逐水",
+        "开窍醒神",
+        "清肝明目",
+        "破血逐瘀",
+        "调和诸药"
+      ],
+      "answer": 4,
+      "explanation": "本题应选“调和诸药”。白术偏健脾燥湿，甘草可调和诸药，但并不意味着甘草与所有药都可无条件合用或长期大量服用，仍须核对安全信息。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s6-055",
+      "subject": 5,
+      "category": "补血药",
+      "stem": "当归主要归入哪类补虚药？",
+      "options": [
+        "补血药",
+        "补气药",
+        "补阳药",
+        "清热药",
+        "开窍药"
+      ],
+      "answer": 0,
+      "explanation": "本题应选“补血药”。当归与熟地黄均涉及补血，生地黄与熟地黄在炮制和功效上有区别。不能将同一来源的不同炮制品直接等量替换。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s6-056",
+      "subject": 5,
+      "category": "补血药",
+      "stem": "熟地黄与生地黄相比，传统功效更偏向什么？",
+      "options": [
+        "发散风热",
+        "补血滋阴",
+        "清热泻火",
+        "涌吐痰涎",
+        "峻下逐水"
+      ],
+      "answer": 1,
+      "explanation": "本题应选“补血滋阴”。当归与熟地黄均涉及补血，生地黄与熟地黄在炮制和功效上有区别。不能将同一来源的不同炮制品直接等量替换。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s6-057",
+      "subject": 5,
+      "category": "补阴药",
+      "stem": "麦冬传统功效中与肺阴相关的一项是？",
+      "options": [
+        "温肺散寒",
+        "发汗解表",
+        "养阴润肺",
+        "峻下逐水",
+        "补火助阳"
+      ],
+      "answer": 2,
+      "explanation": "本题应选“养阴润肺”。麦冬与枸杞子均可归入补阴类学习，但功效侧重不同。药食两用或常见并不保证适合每个人，合并用药也需核对。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s6-058",
+      "subject": 5,
+      "category": "补阴药",
+      "stem": "枸杞子传统功效中的肝肾相关组合是？",
+      "options": [
+        "温中散寒",
+        "清热燥湿",
+        "破气消积",
+        "滋补肝肾益精明目",
+        "涌吐痰涎"
+      ],
+      "answer": 3,
+      "explanation": "本题应选“滋补肝肾益精明目”。麦冬与枸杞子均可归入补阴类学习，但功效侧重不同。药食两用或常见并不保证适合每个人，合并用药也需核对。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s6-059",
+      "subject": 5,
+      "category": "收涩药",
+      "stem": "五味子主要归入哪类药？",
+      "options": [
+        "解表药",
+        "攻下药",
+        "温里药",
+        "驱虫药",
+        "收涩药"
+      ],
+      "answer": 4,
+      "explanation": "本题应选“收涩药”。五味子与山茱萸均有收涩相关作用，具体功效不同。收涩不适合所有出汗、腹泻等症状，应结合病因和辨证使用。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s6-060",
+      "subject": 5,
+      "category": "收涩药",
+      "stem": "山茱萸传统功效中与肝肾相关的一项是？",
+      "options": [
+        "补益肝肾",
+        "清热燥湿",
+        "开窍醒神",
+        "峻下逐水",
+        "涌吐痰涎"
+      ],
+      "answer": 0,
+      "explanation": "本题应选“补益肝肾”。五味子与山茱萸均有收涩相关作用，具体功效不同。收涩不适合所有出汗、腹泻等症状，应结合病因和辨证使用。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s7-001",
+      "subject": 6,
+      "category": "中医基础",
+      "stem": "中医学认识人体与自然社会关系的重要特点是？",
+      "options": [
+        "只看单个化验值",
+        "完全忽略环境",
+        "仅按药价选药",
+        "整体观念",
+        "只看局部颜色"
+      ],
+      "answer": 3,
+      "explanation": "本题应选“整体观念”。整体观念与辨证论治是中医理论学习的基础。前者重视联系，后者重视证候判断；实际诊疗仍须结合检查和专业评估。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s7-002",
+      "subject": 6,
+      "category": "中医基础",
+      "stem": "中医学根据证候确定治法的基本特点是？",
+      "options": [
+        "同症永远同药",
+        "所有患者同方",
+        "只按商品名选药",
+        "忽略病机",
+        "辨证论治"
+      ],
+      "answer": 4,
+      "explanation": "本题应选“辨证论治”。整体观念与辨证论治是中医理论学习的基础。前者重视联系，后者重视证候判断；实际诊疗仍须结合检查和专业评估。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s7-003",
+      "subject": 6,
+      "category": "阴阳学说",
+      "stem": "阴阳之间相互制约主要体现哪种关系？",
+      "options": [
+        "对立制约",
+        "毫无关联",
+        "完全同一",
+        "永远单向增加",
+        "互不影响"
+      ],
+      "answer": 0,
+      "explanation": "本题应选“对立制约”。对立制约和互根互用描述不同方面。阴阳是传统理论中的关系概括，不应把某个现代检查指标机械等同为阴或阳。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s7-004",
+      "subject": 6,
+      "category": "阴阳学说",
+      "stem": "阴阳双方互为存在前提主要体现哪种关系？",
+      "options": [
+        "单纯分离",
+        "互根互用",
+        "相互独立",
+        "永远不变",
+        "只减不增"
+      ],
+      "answer": 1,
+      "explanation": "本题应选“互根互用”。对立制约和互根互用描述不同方面。阴阳是传统理论中的关系概括，不应把某个现代检查指标机械等同为阴或阳。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s7-005",
+      "subject": 6,
+      "category": "阴阳学说",
+      "stem": "阴虚不能制阳而出现虚热，理论上称为？",
+      "options": [
+        "阳虚则寒",
+        "阳盛则寒",
+        "阴虚则热",
+        "阴盛则热",
+        "阴阳无关"
+      ],
+      "answer": 2,
+      "explanation": "本题应选“阴虚则热”。虚热和虚寒的理论病机不同。热或寒的主观感觉不能单独确定证型，需结合其他表现与专业辨证。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s7-006",
+      "subject": 6,
+      "category": "阴阳学说",
+      "stem": "阳虚失于温煦而出现虚寒，理论上称为？",
+      "options": [
+        "阴虚则热",
+        "阴盛则热",
+        "阳盛则寒",
+        "阳虚则寒",
+        "阴阳无关"
+      ],
+      "answer": 3,
+      "explanation": "本题应选“阳虚则寒”。虚热和虚寒的理论病机不同。热或寒的主观感觉不能单独确定证型，需结合其他表现与专业辨证。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s7-007",
+      "subject": 6,
+      "category": "五行学说",
+      "stem": "五行中木所生的是哪一行？",
+      "options": [
+        "金",
+        "水",
+        "土",
+        "木",
+        "火"
+      ],
+      "answer": 4,
+      "explanation": "本题应选“火”。五行相生次序为木火土金水循环，相克关系另有次序。本题仅考理论关系，不应据五行对应自行替代疾病诊断。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s7-008",
+      "subject": 6,
+      "category": "五行学说",
+      "stem": "五行中水所克的是哪一行？",
+      "options": [
+        "火",
+        "木",
+        "金",
+        "土",
+        "水"
+      ],
+      "answer": 0,
+      "explanation": "本题应选“火”。五行相生次序为木火土金水循环，相克关系另有次序。本题仅考理论关系，不应据五行对应自行替代疾病诊断。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s7-009",
+      "subject": 6,
+      "category": "五行学说",
+      "stem": "五脏配属五行时，肝通常配属什么？",
+      "options": [
+        "火",
+        "木",
+        "土",
+        "金",
+        "水"
+      ],
+      "answer": 1,
+      "explanation": "本题应选“木”。传统对应为肝木、心火、脾土、肺金、肾水。此为中医理论模型，不等同器官现代解剖或生理功能的完整描述。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s7-010",
+      "subject": 6,
+      "category": "五行学说",
+      "stem": "五脏配属五行时，肺通常配属什么？",
+      "options": [
+        "木",
+        "火",
+        "金",
+        "土",
+        "水"
+      ],
+      "answer": 2,
+      "explanation": "本题应选“金”。传统对应为肝木、心火、脾土、肺金、肾水。此为中医理论模型，不等同器官现代解剖或生理功能的完整描述。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s7-011",
+      "subject": 6,
+      "category": "藏象基础",
+      "stem": "传统藏象理论中，心的主要功能之一是？",
+      "options": [
+        "主运化",
+        "主疏泄",
+        "主藏精",
+        "主血脉",
+        "主通调水道"
+      ],
+      "answer": 3,
+      "explanation": "本题应选“主血脉”。心与肺的理论功能不同。中医脏腑概念与现代解剖器官存在联系但不能完全画等号，应在各自体系中理解。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s7-012",
+      "subject": 6,
+      "category": "藏象基础",
+      "stem": "传统藏象理论中，肺的主要功能之一是？",
+      "options": [
+        "主运化",
+        "主藏血",
+        "主藏精",
+        "主受纳腐熟",
+        "主气司呼吸"
+      ],
+      "answer": 4,
+      "explanation": "本题应选“主气司呼吸”。心与肺的理论功能不同。中医脏腑概念与现代解剖器官存在联系但不能完全画等号，应在各自体系中理解。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s7-013",
+      "subject": 6,
+      "category": "藏象基础",
+      "stem": "传统藏象理论中，脾的主要功能是？",
+      "options": [
+        "主运化",
+        "主藏血",
+        "主藏精",
+        "主疏泄",
+        "主血脉"
+      ],
+      "answer": 0,
+      "explanation": "本题应选“主运化”。脾运化、肝疏泄各有理论含义，不能把单一消化症状或情绪波动直接等同某脏疾病。辨证应综合资料。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s7-014",
+      "subject": 6,
+      "category": "藏象基础",
+      "stem": "传统藏象理论中，肝的主要功能之一是？",
+      "options": [
+        "主受纳",
+        "主疏泄",
+        "主气化水液为唯一功能",
+        "主传化糟粕",
+        "主腐熟水谷"
+      ],
+      "answer": 1,
+      "explanation": "本题应选“主疏泄”。脾运化、肝疏泄各有理论含义，不能把单一消化症状或情绪波动直接等同某脏疾病。辨证应综合资料。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s7-015",
+      "subject": 6,
+      "category": "藏象基础",
+      "stem": "传统藏象理论中，肾的主要功能之一是？",
+      "options": [
+        "主运化",
+        "主疏泄",
+        "藏精",
+        "主血脉",
+        "主受纳"
+      ],
+      "answer": 2,
+      "explanation": "本题应选“藏精”。肾与胃属于不同脏腑类别，理论功能也不同。题目用于辨认基础概念，不据此提供个体用药或疾病诊断。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s7-016",
+      "subject": 6,
+      "category": "藏象基础",
+      "stem": "传统藏象理论中，胃的主要功能是？",
+      "options": [
+        "藏精",
+        "藏血",
+        "主神明",
+        "受纳腐熟水谷",
+        "主宣发肃降"
+      ],
+      "answer": 3,
+      "explanation": "本题应选“受纳腐熟水谷”。肾与胃属于不同脏腑类别，理论功能也不同。题目用于辨认基础概念，不据此提供个体用药或疾病诊断。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s7-017",
+      "subject": 6,
+      "category": "气血津液",
+      "stem": "气对脏腑组织活动的促进作用称为？",
+      "options": [
+        "固摄作用",
+        "防御作用",
+        "温煦作用",
+        "气化作用",
+        "推动作用"
+      ],
+      "answer": 4,
+      "explanation": "本题应选“推动作用”。气的推动与固摄相互协调但含义不同。不能只根据疲倦或出汗一种表现就判断全部病机，需综合辨证。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s7-018",
+      "subject": 6,
+      "category": "气血津液",
+      "stem": "气对血液、津液等的约束作用称为？",
+      "options": [
+        "固摄作用",
+        "推动作用",
+        "温煦作用",
+        "防御作用",
+        "气化作用"
+      ],
+      "answer": 0,
+      "explanation": "本题应选“固摄作用”。气的推动与固摄相互协调但含义不同。不能只根据疲倦或出汗一种表现就判断全部病机，需综合辨证。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s7-019",
+      "subject": 6,
+      "category": "气血津液",
+      "stem": "气对机体抵御外邪的作用称为？",
+      "options": [
+        "单纯固摄",
+        "防御作用",
+        "单纯推动",
+        "单纯濡养",
+        "单纯承载"
+      ],
+      "answer": 1,
+      "explanation": "本题应选“防御作用”。防御为气的功能之一，濡养为血的重要功能。传统概念与现代检验指标不是一一对应，不能替代血常规等医学评估。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s7-020",
+      "subject": 6,
+      "category": "气血津液",
+      "stem": "血在传统理论中的主要作用之一是？",
+      "options": [
+        "仅提供包装体积",
+        "只负责气化",
+        "濡养滋润",
+        "只负责纳气",
+        "只负责疏泄"
+      ],
+      "answer": 2,
+      "explanation": "本题应选“濡养滋润”。防御为气的功能之一，濡养为血的重要功能。传统概念与现代检验指标不是一一对应，不能替代血常规等医学评估。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s7-021",
+      "subject": 6,
+      "category": "经络基础",
+      "stem": "十二经脉在传统分类中包括多少条阴经？",
+      "options": [
+        "三条",
+        "四条",
+        "八条",
+        "六条",
+        "十二条"
+      ],
+      "answer": 3,
+      "explanation": "本题应选“六条”。十二经脉分手足三阴、手足三阳，共六阴六阳。经脉分类属于理论记忆内容，不构成自行针刺或治疗操作指导。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s7-022",
+      "subject": 6,
+      "category": "经络基础",
+      "stem": "十二经脉在传统分类中包括多少条阳经？",
+      "options": [
+        "三条",
+        "四条",
+        "八条",
+        "十二条",
+        "六条"
+      ],
+      "answer": 4,
+      "explanation": "本题应选“六条”。十二经脉分手足三阴、手足三阳，共六阴六阳。经脉分类属于理论记忆内容，不构成自行针刺或治疗操作指导。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s7-023",
+      "subject": 6,
+      "category": "病因基础",
+      "stem": "六淫中的风邪常被概括为何种性质？",
+      "options": [
+        "善行数变",
+        "重浊黏滞",
+        "凝滞收引",
+        "炎热升散",
+        "干涩伤津"
+      ],
+      "answer": 0,
+      "explanation": "本题应选“善行数变”。风、寒的理论致病特点不同。六淫描述的是传统病因病机特征，实际发热、疼痛等症状仍须排查感染或其他疾病。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s7-024",
+      "subject": 6,
+      "category": "病因基础",
+      "stem": "六淫中的寒邪常被概括为何种性质？",
+      "options": [
+        "善行数变",
+        "凝滞收引",
+        "炎热升散",
+        "黏滞趋下",
+        "干涩伤津"
+      ],
+      "answer": 1,
+      "explanation": "本题应选“凝滞收引”。风、寒的理论致病特点不同。六淫描述的是传统病因病机特征，实际发热、疼痛等症状仍须排查感染或其他疾病。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s7-025",
+      "subject": 6,
+      "category": "病因基础",
+      "stem": "湿邪的典型理论性质是什么？",
+      "options": [
+        "轻扬开泄",
+        "干涩伤津",
+        "重浊黏滞",
+        "炎热升散",
+        "凝滞收引"
+      ],
+      "answer": 2,
+      "explanation": "本题应选“重浊黏滞”。湿与燥的病性概括不同。症状判断要结合整体情况，不宜凭舌面或皮肤一张照片自行确定证型并购药。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s7-026",
+      "subject": 6,
+      "category": "病因基础",
+      "stem": "燥邪的典型理论性质是什么？",
+      "options": [
+        "重浊黏滞",
+        "凝滞收引",
+        "善行数变",
+        "干涩伤津",
+        "黏滞趋下"
+      ],
+      "answer": 3,
+      "explanation": "本题应选“干涩伤津”。湿与燥的病性概括不同。症状判断要结合整体情况，不宜凭舌面或皮肤一张照片自行确定证型并购药。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s7-027",
+      "subject": 6,
+      "category": "病因基础",
+      "stem": "传统病因理论中，怒常对应影响哪一脏？",
+      "options": [
+        "心",
+        "脾",
+        "肺",
+        "肾",
+        "肝"
+      ],
+      "answer": 4,
+      "explanation": "本题应选“肝”。七情与脏腑的对应是中医理论学习内容，不代表情绪能够解释所有器质性病变，也不应据此忽视持续心理困扰的专业支持。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s7-028",
+      "subject": 6,
+      "category": "病因基础",
+      "stem": "传统病因理论中，思常对应影响哪一脏？",
+      "options": [
+        "脾",
+        "心",
+        "肝",
+        "肺",
+        "肾"
+      ],
+      "answer": 0,
+      "explanation": "本题应选“脾”。七情与脏腑的对应是中医理论学习内容，不代表情绪能够解释所有器质性病变，也不应据此忽视持续心理困扰的专业支持。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s7-029",
+      "subject": 6,
+      "category": "四诊基础",
+      "stem": "观察神色形态及舌象属于哪一诊？",
+      "options": [
+        "闻诊",
+        "望诊",
+        "问诊",
+        "切诊",
+        "仅化验诊断"
+      ],
+      "answer": 1,
+      "explanation": "本题应选“望诊”。望、闻、问、切收集不同信息，强调综合判断。单独某一诊的信息通常不足以作出完整辨证结论。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s7-030",
+      "subject": 6,
+      "category": "四诊基础",
+      "stem": "听声音和嗅气味属于哪一诊？",
+      "options": [
+        "望诊",
+        "问诊",
+        "闻诊",
+        "切诊",
+        "仅影像检查"
+      ],
+      "answer": 2,
+      "explanation": "本题应选“闻诊”。望、闻、问、切收集不同信息，强调综合判断。单独某一诊的信息通常不足以作出完整辨证结论。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s7-031",
+      "subject": 6,
+      "category": "四诊基础",
+      "stem": "询问症状、病史和生活情况属于哪一诊？",
+      "options": [
+        "望诊",
+        "闻诊",
+        "切诊",
+        "问诊",
+        "仅实验室检查"
+      ],
+      "answer": 3,
+      "explanation": "本题应选“问诊”。问诊和切诊各有信息来源，不能互相替代。在线文字或图片咨询难以完成全部四诊，应明确其判断限制。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s7-032",
+      "subject": 6,
+      "category": "四诊基础",
+      "stem": "诊脉及按诊主要属于哪一诊？",
+      "options": [
+        "问诊",
+        "望诊",
+        "闻诊",
+        "仅影像检查",
+        "切诊"
+      ],
+      "answer": 4,
+      "explanation": "本题应选“切诊”。问诊和切诊各有信息来源，不能互相替代。在线文字或图片咨询难以完成全部四诊，应明确其判断限制。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s7-033",
+      "subject": 6,
+      "category": "八纲辨证",
+      "stem": "八纲中主要辨别病位浅深的纲领是？",
+      "options": [
+        "表里",
+        "寒热",
+        "虚实",
+        "气血",
+        "津液"
+      ],
+      "answer": 0,
+      "explanation": "本题应选“表里”。八纲为阴阳、表里、寒热、虚实。表里与寒热各有侧重，表证不必然等同寒证，里证也不必然等同热证。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s7-034",
+      "subject": 6,
+      "category": "八纲辨证",
+      "stem": "八纲中主要辨别病性寒热的纲领是？",
+      "options": [
+        "表里",
+        "寒热",
+        "经络",
+        "脏腑",
+        "营卫"
+      ],
+      "answer": 1,
+      "explanation": "本题应选“寒热”。八纲为阴阳、表里、寒热、虚实。表里与寒热各有侧重，表证不必然等同寒证，里证也不必然等同热证。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s7-035",
+      "subject": 6,
+      "category": "八纲辨证",
+      "stem": "八纲中主要辨别正邪盛衰的纲领是？",
+      "options": [
+        "表里",
+        "五行",
+        "虚实",
+        "经络",
+        "六气"
+      ],
+      "answer": 2,
+      "explanation": "本题应选“虚实”。虚实反映正气与邪气的相对状态，阴阳概括其他纲领。应理解对应关系，不把虚实等同体型胖瘦或单一化验结果。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s7-036",
+      "subject": 6,
+      "category": "八纲辨证",
+      "stem": "八纲辨证中起总纲作用的是？",
+      "options": [
+        "表里以外的五味",
+        "五行",
+        "药材产地",
+        "阴阳",
+        "炮制方法"
+      ],
+      "answer": 3,
+      "explanation": "本题应选“阴阳”。虚实反映正气与邪气的相对状态，阴阳概括其他纲领。应理解对应关系，不把虚实等同体型胖瘦或单一化验结果。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s7-037",
+      "subject": 6,
+      "category": "治则基础",
+      "stem": "针对热证采用寒凉治法，传统称为？",
+      "options": [
+        "寒者热之",
+        "虚则补之",
+        "实则泻之",
+        "塞因塞用",
+        "热者寒之"
+      ],
+      "answer": 4,
+      "explanation": "本题应选“热者寒之”。寒热治则必须建立在正确辨证基础上。发热不必然等同所有热证，怕冷也不能直接决定用温热药，不能自行套用治则。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s7-038",
+      "subject": 6,
+      "category": "治则基础",
+      "stem": "针对寒证采用温热治法，传统称为？",
+      "options": [
+        "寒者热之",
+        "热者寒之",
+        "虚则补之",
+        "实则泻之",
+        "通因通用"
+      ],
+      "answer": 0,
+      "explanation": "本题应选“寒者热之”。寒热治则必须建立在正确辨证基础上。发热不必然等同所有热证，怕冷也不能直接决定用温热药，不能自行套用治则。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s7-039",
+      "subject": 6,
+      "category": "治则基础",
+      "stem": "针对虚证采用补益法，传统称为？",
+      "options": [
+        "实则泻之",
+        "虚则补之",
+        "热者寒之",
+        "寒者热之",
+        "通因通用"
+      ],
+      "answer": 1,
+      "explanation": "本题应选“虚则补之”。补虚与泻实是基本治则，复杂证候可能虚实夹杂。不能将虚等同需要补品，也不能忽略药物相互作用和基础疾病。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s7-040",
+      "subject": 6,
+      "category": "治则基础",
+      "stem": "针对实证采用祛邪法，传统称为？",
+      "options": [
+        "虚则补之",
+        "寒者热之",
+        "实则泻之",
+        "热者寒之",
+        "塞因塞用"
+      ],
+      "answer": 2,
+      "explanation": "本题应选“实则泻之”。补虚与泻实是基本治则，复杂证候可能虚实夹杂。不能将虚等同需要补品，也不能忽略药物相互作用和基础疾病。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s7-041",
+      "subject": 6,
+      "category": "处方审核",
+      "stem": "中药处方出现药名含糊、品种无法确认时应如何处理？",
+      "options": [
+        "凭售价猜药",
+        "随意用同音药替代",
+        "忽略药名直接发药",
+        "暂停调配并联系处方医师核实",
+        "由包装颜色决定"
+      ],
+      "answer": 3,
+      "explanation": "本题应选“暂停调配并联系处方医师核实”。药名与炮制规格影响品种和用药安全。药师应依法依规核实，不能自行猜测或擅自改变处方要求。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s7-042",
+      "subject": 6,
+      "category": "处方审核",
+      "stem": "发现生品与炮制品要求不明确时应如何处理？",
+      "options": [
+        "一律以生品替代",
+        "一律以任意炮制品替代",
+        "只按重量相同替代",
+        "无需记录沟通",
+        "核实具体炮制品后调配"
+      ],
+      "answer": 4,
+      "explanation": "本题应选“核实具体炮制品后调配”。药名与炮制规格影响品种和用药安全。药师应依法依规核实，不能自行猜测或擅自改变处方要求。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s7-043",
+      "subject": 6,
+      "category": "饮片调剂",
+      "stem": "调配中药饮片时，核对重量应使用什么？",
+      "options": [
+        "经校准或检定符合要求的衡器",
+        "凭手抓估计",
+        "只按包装体积",
+        "只看颜色",
+        "家用饭碗估量"
+      ],
+      "answer": 0,
+      "explanation": "本题应选“经校准或检定符合要求的衡器”。准确称量和完整复核是调剂基础。发现差错应及时纠正、记录和改进流程，不能仅以总重量相等替代品种正确。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s7-044",
+      "subject": 6,
+      "category": "饮片调剂",
+      "stem": "复核处方发现漏配一味药时应怎么办？",
+      "options": [
+        "直接发出无需说明",
+        "依程序纠正并重新复核",
+        "用另一味补足重量",
+        "只修改标签不补配",
+        "隐瞒差错"
+      ],
+      "answer": 1,
+      "explanation": "本题应选“依程序纠正并重新复核”。准确称量和完整复核是调剂基础。发现差错应及时纠正、记录和改进流程，不能仅以总重量相等替代品种正确。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s7-045",
+      "subject": 6,
+      "category": "特殊煎煮",
+      "stem": "处方注明后下的饮片应如何安排？",
+      "options": [
+        "一律与所有药同煎至结束",
+        "一律不用加热",
+        "按要求在煎煮后阶段加入",
+        "直接弃去",
+        "任意加倍煎煮时间"
+      ],
+      "answer": 2,
+      "explanation": "本题应选“按要求在煎煮后阶段加入”。先煎、后下等方法取决于具体品种和处方。药师应交代清楚，不能将某个统一分钟数套用全部饮片。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s7-046",
+      "subject": 6,
+      "category": "特殊煎煮",
+      "stem": "需要特殊煎煮的饮片调剂时宜如何处理？",
+      "options": [
+        "去掉所有提示",
+        "与普通饮片混放且不说明",
+        "只写药价",
+        "单独标识并说明煎法",
+        "让患者自行猜测"
+      ],
+      "answer": 3,
+      "explanation": "本题应选“单独标识并说明煎法”。先煎、后下等方法取决于具体品种和处方。药师应交代清楚，不能将某个统一分钟数套用全部饮片。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s7-047",
+      "subject": 6,
+      "category": "特殊煎煮",
+      "stem": "包煎的基本操作含义是什么？",
+      "options": [
+        "连同外包装塑料袋煮",
+        "完全不接触水",
+        "先高温烧成灰",
+        "只取袋外标签",
+        "用适宜材料包裹饮片后煎煮"
+      ],
+      "answer": 4,
+      "explanation": "本题应选“用适宜材料包裹饮片后煎煮”。包煎与烊化是不同特殊煎服方法。包装材料需适宜，药品外包装不能直接当煎药袋；具体操作遵循专业交代。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s7-048",
+      "subject": 6,
+      "category": "特殊煎煮",
+      "stem": "烊化用于处理某些胶类药时，主要含义是什么？",
+      "options": [
+        "使其溶化后按要求兑入药液",
+        "直接烧焦",
+        "研磨后不加液体干吞",
+        "随意冷冻",
+        "任意混入全部药渣"
+      ],
+      "answer": 0,
+      "explanation": "本题应选“使其溶化后按要求兑入药液”。包煎与烊化是不同特殊煎服方法。包装材料需适宜，药品外包装不能直接当煎药袋；具体操作遵循专业交代。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s7-049",
+      "subject": 6,
+      "category": "用药咨询",
+      "stem": "患者同时服用中药与西药，药师首先需要了解什么？",
+      "options": [
+        "只问中药价格",
+        "全部药物名称剂量和用药时间",
+        "只问药盒颜色",
+        "只问购买渠道",
+        "不需了解西药"
+      ],
+      "answer": 1,
+      "explanation": "本题应选“全部药物名称剂量和用药时间”。中西药合用应完整核对，关注重复成分、相互作用和器官功能。天然来源不能作为安全保证，也不能据此自行停用原治疗。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s7-050",
+      "subject": 6,
+      "category": "用药咨询",
+      "stem": "患者认为天然中药一定无不良反应，应怎样解释？",
+      "options": [
+        "天然药绝无风险",
+        "可无限加量",
+        "天然来源仍可能有毒性和相互作用",
+        "不需关注肝肾功能",
+        "可替代所有处方药"
+      ],
+      "answer": 2,
+      "explanation": "本题应选“天然来源仍可能有毒性和相互作用”。中西药合用应完整核对，关注重复成分、相互作用和器官功能。天然来源不能作为安全保证，也不能据此自行停用原治疗。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s7-051",
+      "subject": 6,
+      "category": "特殊人群",
+      "stem": "孕期患者咨询中成药，宜优先核对哪些信息？",
+      "options": [
+        "只看是否植物来源",
+        "只看包装是否绿色",
+        "只看商品名",
+        "孕周处方及说明书禁忌等",
+        "只看广告推荐"
+      ],
+      "answer": 3,
+      "explanation": "本题应选“孕周处方及说明书禁忌等”。孕期和儿童均需个体化评估。中成药的适用人群、剂量和禁忌有具体要求，不能按天然或传统使用经验简单保证安全。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s7-052",
+      "subject": 6,
+      "category": "特殊人群",
+      "stem": "儿童服用中成药能否直接照搬成人剂量？",
+      "options": [
+        "可以一律照搬",
+        "只需凭口味调整",
+        "所有药都减半即可",
+        "无需核对适用年龄",
+        "不能，应按年龄体重及说明书专业评估"
+      ],
+      "answer": 4,
+      "explanation": "本题应选“不能，应按年龄体重及说明书专业评估”。孕期和儿童均需个体化评估。中成药的适用人群、剂量和禁忌有具体要求，不能按天然或传统使用经验简单保证安全。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s7-053",
+      "subject": 6,
+      "category": "储存养护",
+      "stem": "中药饮片储存中控制湿度主要为了减少什么风险？",
+      "options": [
+        "吸潮霉变等质量问题",
+        "提高广告效果",
+        "改变法定基原",
+        "自动延长有效期",
+        "替代所有检验"
+      ],
+      "answer": 0,
+      "explanation": "本题应选“吸潮霉变等质量问题”。养护应按品种要求实施，异常品需质量评估。霉变不等于简单潮湿，不能通过晒干、清洗掩盖后继续使用。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s7-054",
+      "subject": 6,
+      "category": "储存养护",
+      "stem": "发现饮片出现明显霉变时应如何处理？",
+      "options": [
+        "清洗后继续售卖",
+        "隔离并依质量管理程序处理",
+        "晒干即认定合格",
+        "与好药混合出售",
+        "用香料掩盖气味"
+      ],
+      "answer": 1,
+      "explanation": "本题应选“隔离并依质量管理程序处理”。养护应按品种要求实施，异常品需质量评估。霉变不等于简单潮湿，不能通过晒干、清洗掩盖后继续使用。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s7-055",
+      "subject": 6,
+      "category": "储存养护",
+      "stem": "含挥发性成分的饮片储存时应重点注意什么？",
+      "options": [
+        "长期敞口暴晒",
+        "任意加热烘烤",
+        "适宜密闭并避免不当高温",
+        "与强气味物品混放",
+        "故意保持潮湿"
+      ],
+      "answer": 2,
+      "explanation": "本题应选“适宜密闭并避免不当高温”。不同饮片养护要求不同。挥发性成分可能散失，虫蛀可能造成质量损害；应依据标准和质量体系处置而非凭外观简单放行。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s7-056",
+      "subject": 6,
+      "category": "储存养护",
+      "stem": "虫蛀饮片的质量处理原则是什么？",
+      "options": [
+        "挑掉虫即可一律合格",
+        "只增加售价",
+        "与新药混合掩盖",
+        "隔离评估并依程序处置",
+        "不作任何记录"
+      ],
+      "answer": 3,
+      "explanation": "本题应选“隔离评估并依程序处置”。不同饮片养护要求不同。挥发性成分可能散失，虫蛀可能造成质量损害；应依据标准和质量体系处置而非凭外观简单放行。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s7-057",
+      "subject": 6,
+      "category": "药物警戒",
+      "stem": "服用中药后出现疑似不良反应，应如何记录？",
+      "options": [
+        "只记药店名称",
+        "只记包装颜色",
+        "只记售价",
+        "完全不需要记录",
+        "记录品种批号剂量时间症状及合用药"
+      ],
+      "answer": 4,
+      "explanation": "本题应选“记录品种批号剂量时间症状及合用药”。完整记录有助于不良反应评估，但急症救治优先。呼吸困难、面唇肿胀等可能提示严重过敏，不能因是中药而延误处理。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s7-058",
+      "subject": 6,
+      "category": "药物警戒",
+      "stem": "服药后出现呼吸困难、面唇肿胀等，应优先怎么办？",
+      "options": [
+        "立即寻求急救并停止继续服用可疑药物",
+        "继续加量观察",
+        "仅等待下次复诊",
+        "自行换同类药继续服用",
+        "只在网上留言"
+      ],
+      "answer": 0,
+      "explanation": "本题应选“立即寻求急救并停止继续服用可疑药物”。完整记录有助于不良反应评估，但急症救治优先。呼吸困难、面唇肿胀等可能提示严重过敏，不能因是中药而延误处理。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s7-059",
+      "subject": 6,
+      "category": "信息与服务",
+      "stem": "中成药说明书与网络经验冲突时，应先核对什么？",
+      "options": [
+        "网络点赞数",
+        "批准说明书与可靠专业资料",
+        "销售排名",
+        "广告代言人",
+        "包装美观程度"
+      ],
+      "answer": 1,
+      "explanation": "本题应选“批准说明书与可靠专业资料”。信息应有可追溯来源，个体诊疗需要完整信息。考试概念练习与医疗建议用途不同，不能把学习系统当作在线开方工具。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "s7-060",
+      "subject": 6,
+      "category": "信息与服务",
+      "stem": "仅凭单张舌象照片能否可靠制定个体中药处方？",
+      "options": [
+        "能替代全部四诊",
+        "能排除所有疾病",
+        "不能，应结合完整诊疗信息由专业人员评估",
+        "可直接确定所有剂量",
+        "可保证适用于所有人"
+      ],
+      "answer": 2,
+      "explanation": "本题应选“不能，应结合完整诊疗信息由专业人员评估”。信息应有可追溯来源，个体诊疗需要完整信息。考试概念练习与医疗建议用途不同，不能把学习系统当作在线开方工具。",
+      "review": "待逐题专业复核",
+      "source": "tcm-foundation",
+      "evidence": {
+        "status": "pending",
+        "reference": null,
+        "locator": null,
+        "reviewer": null,
+        "reviewedAt": null
+      }
     }
-  ]
+  ],
+  "tracks": {
+    "pharmacy": {
+      "name": "药学类",
+      "subjects": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "tcm": {
+      "name": "中药学类",
+      "subjects": [
+        4,
+        5,
+        6,
+        3
+      ]
+    }
+  }
 };
